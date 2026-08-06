@@ -51,7 +51,7 @@ print("==============================")
 # TODO 4: print item 1 using item_1_name and item_1_price (see example output)
 print(f"1. {item_1_name} - ${item_1_price}")
 # TODO 5: print item 2 using item_2_name and item_2_price
-print("Tea 3.50")
+print(f"2. {item_2_name} - ${item_2_price}")
 # TODO 6: print item 3 using item_3_name and item_3_price
 print("Muffin 5.00")
 # TODO 7: print item 4 using item_4_name and item_4_price
