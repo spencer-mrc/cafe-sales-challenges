@@ -36,11 +36,11 @@ HINTS
 """
 
 MENU = {
-    "Coffee": 4.50,
-    "Tea": 3.50,
-    "Muffin": 5.00,
-    "Toastie": 6.50,
-    "Hot Chocolate": 4.00,
+    "coffee": 4.50,
+    "tea": 3.50,
+    "muffin": 5.00,
+    "toastie": 6.50,
+    "hot chocolate": 4.00,
 }
 
 total = 0
@@ -51,6 +51,20 @@ total = 0
 #   - if the answer is a valid menu item, adds its price to `total`
 #     and prints "Added {item} - ${price}"
 #   - otherwise prints "Sorry, {item} is not on the menu."
+
+order = "not done"
+
+while order != "done":
+
+   order = input("What would you like? (type 'done' to finish): ")
+   
+   if order in MENU:
+      price = MENU[order]
+      total += price
+      print(f"added {order} - ${price}")
+
+
+
 
 
 # TODO: after the loop finishes, print the final total, e.g. "Your total is $9.5"
